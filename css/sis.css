@@ -1,0 +1,47 @@
+.contenedor{
+    display: grid;
+    grid-template-areas:
+        "header header header header"
+        "main main menu menu"
+        "main main login login"
+        "bloques bloques bloques bloques"
+        "footer footer footer footer";
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 150px 250px 250px 150px 80px;
+}
+header{
+    grid-area: header;
+    background: black;
+    color: white;
+    text-align: center;
+}
+main{
+    grid-area: main;
+    background: lightgray;
+}
+
+.menu{
+    grid-area: menu;
+    background: orange;
+}
+
+.login{
+    grid-area: login;
+    background: lightblue;
+}
+
+.bloques{
+    grid-area: bloques;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.bloques div:nth-child(1){ background: lightgreen; }
+.bloques div:nth-child(2){ background: yellow; }
+.bloques div:nth-child(3){ background: red; }
+.bloques div:nth-child(4){ background: orange; }
+
+footer{
+    grid-area: footer;
+    background: black;
+}

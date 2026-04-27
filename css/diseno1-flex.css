@@ -1,0 +1,33 @@
+.contenedor-principal{
+    max-width: 1440px;
+    margin: auto;
+}
+.contenedor{
+    display: flex;
+    height: 900px;
+}
+header{
+    height: 350px;
+    background-color: darkorange;
+    text-align: center;
+}
+footer{
+    height: 50px;
+    background-color: saddlebrown;
+    text-align: center;
+}
+nav{
+    background-color: orange;
+    text-align: center;
+    width: 25%;
+}
+main{
+    background-color: seashell;
+    text-align: center;
+    width: 50%;
+}
+.login{
+    background-color: peachpuff;
+    text-align: center;
+    width: 25%;
+}
